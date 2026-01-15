@@ -1,0 +1,115 @@
+
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(-45deg, #f5d3f5, #e6c0f0, #d8b0e8, #caa0e0);
+  background-size: 400% 400%;
+  animation: gradientBG 20s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Карточка формы */
+.card {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  max-width: 400px;
+  width: 90%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+h2 {
+  color: #5a3e8f;
+}
+
+/* ===== COMMON BUTTON STYLE ===== */
+
+.btn-purple {
+  background: linear-gradient(135deg, #7b5cd6, #b38add);
+  border: none;
+  outline: none;
+  border-radius: 30px;
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  color: #fff;
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(123, 92, 214, 0.35);
+  transition: all 0.3s ease;
+}
+
+.btn-purple:hover {
+  background: linear-gradient(135deg, #6a4bc3, #a378d1);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(123, 92, 214, 0.45);
+}
+
+.btn-purple:active {
+  transform: translateY(0);
+  box-shadow: 0 8px 18px rgba(123, 92, 214, 0.3);
+}
+
+.btn-purple:focus,
+.btn-purple:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(179, 138, 221, 0.25);
+}
+
+.form-control {
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+}
+/* ===== ANSWER PAGE ===== */
+
+.answer-card {
+  animation: fadeInUp 0.8s ease;
+}
+
+.checkmark {
+  font-size: 3rem;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #d8b0e8, #f5c6e8);
+  color: #5a3e8f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.answer-card h2 {
+  color: #5a3e8f;
+}
+
+.answer-card p {
+  color: #555;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
